@@ -6,9 +6,15 @@
 
 body {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   min-height: 100dvh;
+}
+
+button {
+  padding: 1rem 2rem;
+  cursor: pointer;
 }
 
 .container {
@@ -19,7 +25,6 @@ body {
   margin: 2rem 0;
 
   .box {
-    flex: 0 0 calc(100% / 16);
     border: 1px solid black;
     height: 100px;
   }
